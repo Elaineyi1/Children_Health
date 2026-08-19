@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_format_applied_freq",
+  "source_file": "data/01-raw_data/nsch_2023_topical.sas",
+  "source_blob_sha": "6885870bdda0c7ebb651b0cd56efa5442705ed6a",
+  "source_commit": "f109f2e811deb902a77810b041dc822e6041d4be",
+  "notes": "Five VALUE statements (BULLIED_R_LAB, FAMILY_R_LAB, FOODSIT_LAB, SC_SEX_LAB, $FIPSST_LAB) taken verbatim from the script's PROC FORMAT block and applied via a FORMAT statement + PROC FREQ + PROC PRINT against a 10-row synthetic sample, to demonstrate the formats resolving correctly end-to-end -- the original script defines the formats but does not apply them in the same file."
+}

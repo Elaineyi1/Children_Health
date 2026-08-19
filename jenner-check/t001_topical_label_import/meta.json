@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_topical_label_import",
+  "source_file": "data/01-raw_data/nsch_2023_topical.sas",
+  "source_blob_sha": "6885870bdda0c7ebb651b0cd56efa5442705ed6a",
+  "source_commit": "f109f2e811deb902a77810b041dc822e6041d4be",
+  "notes": "DATA step + LABEL block from the NSCH 2023 topical import script; kept a representative 30-variable subset of the original LABEL assignments verbatim and substituted a small synthetic dataset (10 rows) for the external file.nsch_2023e_topical libname source, since the real survey file is not distributed in the repo (see README)."
+}
