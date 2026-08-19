@@ -1,0 +1,52 @@
+                                                   The FREQ Procedure
+
+SC_SEX    Frequency    Percent
+-------------------------------
+Male              5     50.00
+Female            5     50.00
+
+FAMILY_R                                                                 Frequency    Percent
+----------------------------------------------------------------------------------------------
+Two biogical/adoptive parents, currently married                                 3     30.00
+Two biogical/adoptive parents, not currently married                             1     10.00
+Two parents (at least one not biological/adoptive), currently married            1     10.00
+Single mother                                                                    2     20.00
+Single father                                                                    1     10.00
+Grandparent household                                                            1     10.00
+Other relation                                                                   1     10.00
+
+BULLIED_R                            Frequency    Percent
+----------------------------------------------------------
+Never (in the past 12 months)                3     30.00
+1-2 times (in the past 12 months)            2     20.00
+1-2 times per month                          2     20.00
+1-2 times per week                           1     10.00
+Almost every day                             2     20.00
+
+FOODSIT                                                                                 Frequency    Percent
+-------------------------------------------------------------------------------------------------------------
+We could always afford to eat good nutritious meals.                                            4     40.00
+We could always afford enough to eat but not always the kinds of food we should eat.            3     30.00
+Sometimes we could not afford enough to eat.                                                    2     20.00
+Often we could not afford enough to eat.                                                        1     10.00
+
+FIPSST        Frequency    Percent
+-----------------------------------
+California            3     30.00
+Florida               2     20.00
+New York              3     30.00
+Texas                 2     20.00
+
+    FIPSST  SC_SEX                                                               FAMILY_R                          BULLIED_R                                                                               FOODSIT
+----------  ------  ---------------------------------------------------------------------  ---------------------------------  ------------------------------------------------------------------------------------
+California    Male                       Two biogical/adoptive parents, currently married      Never (in the past 12 months)                                  We could always afford to eat good nutritious meals.
+New York    Female                                                          Single mother                1-2 times per month  We could always afford enough to eat but not always the kinds of food we should eat.
+Texas         Male                                                  Grandparent household                   Almost every day                                          Sometimes we could not afford enough to eat.
+Florida     Female                       Two biogical/adoptive parents, currently married  1-2 times (in the past 12 months)                                  We could always afford to eat good nutritious meals.
+California    Male  Two parents (at least one not biological/adoptive), currently married                 1-2 times per week                                              Often we could not afford enough to eat.
+Texas       Female                                                          Single father      Never (in the past 12 months)  We could always afford enough to eat but not always the kinds of food we should eat.
+New York      Male                   Two biogical/adoptive parents, not currently married  1-2 times (in the past 12 months)                                  We could always afford to eat good nutritious meals.
+Florida     Female                                                         Other relation                1-2 times per month                                          Sometimes we could not afford enough to eat.
+California    Male                       Two biogical/adoptive parents, currently married      Never (in the past 12 months)                                  We could always afford to eat good nutritious meals.
+New York    Female                                                          Single mother                   Almost every day  We could always afford enough to eat but not always the kinds of food we should eat.
+

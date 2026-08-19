@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_format_value_labels",
+  "source_file": "data/01-raw_data/nsch_2023_topical.sas",
+  "source_blob_sha": "6885870bdda0c7ebb651b0cd56efa5442705ed6a",
+  "source_commit": "f109f2e811deb902a77810b041dc822e6041d4be",
+  "notes": "The full PROC FORMAT block from the NSCH 2023 topical import script, copied verbatim (all ~474 VALUE statements including the character format $FIPSST_LAB). Fully self-contained -- no external data required -- so no substitution was needed."
+}

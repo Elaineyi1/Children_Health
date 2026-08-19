@@ -1,0 +1,55 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Variables (in creation order):
+
+  #  Variable          Type    Len  Format  Label
+---  ----------------  ----  -----  ------  ----------------------------------------
+  1  FIPSST            Char      2          State FIPS Code
+  2  FPL_IF             Num      8          Imputation Flag for FPL
+  3  A1_GRADE_IF        Num      8          Imputation Flag for A1_GRADE
+  4  SC_HISPANIC_R_IF   Num      8          Imputation Flag for SC_HISPANIC_R
+  5  SC_RACE_R_IF       Num      8          Imputation Flag for SC_RACE_R
+  6  SC_SEX_IF          Num      8          Imputation Flag for SC_SEX
+  7  HHCOUNT_IF         Num      8          Imputation Flag for HHCOUNT
+  8  INSGAP             Num      8          Health Insurance Coverage - Past 12 Months
+  9  INSTYPE            Num      8          Insurance Type (Revised)
+ 10  CURRINS            Num      8          Health Insurance Coverage - Currently Covered
+ 11  BIRTHWT            Num      8          Birth Weight Status
+ 12  MPC_YN             Num      8          Metropolitan Principal City Status
+ 13  METRO_YN           Num      8          Metropolitan Statistical Area Status
+ 14  BMICLASS           Num      8          Body Mass Index, Percentile
+ 15  HOUSE_GEN          Num      8          Parental Nativity
+ 16  FAMILY_R           Num      8          Family Structure
+ 17  FAMCOUNT           Num      8          Number of People That Are Family Members
+ 18  HHCOUNT            Num      8          Number of People Living at Address
+ 19  A1_MENTHEALTH      Num      8          Adult 1 - Mental or Emotional Health
+ 20  A1_PHYSHEALTH      Num      8          Adult 1 - Physical Health
+ 21  A1_MARITAL         Num      8          Adult 1 - Marital Status
+ 22  A1_AGE             Num      8          Adult 1 - Age in Years
+ 23  A1_SEX             Num      8          Adult 1 - Sex
+ 24  ACE7               Num      8          Child Experienced - Victim of Violence
+ 25  ACE8               Num      8          Child Experienced - Lived with Mentally Ill
+ 26  BULLIED_R          Num      8          Bullied, Picked On, or Excluded by Others
+ 27  MAKEFRIEND         Num      8          Difficulty Making or Keeping Friends
+ 28  FOODSIT            Num      8          Food Situation In Household - Past 12 Months
+ 29  SC_AGE_YEARS       Num      8          Age of Selected Child - In Years
+ 30  SC_SEX             Num      8          Sex of Selected Child
+
+-------------------------------------------------------------------------------
+
+
+Age of Selected Child - In Years  Sex of Selected Child  State FIPS Code  Bullied, Picked On, or Excluded by Others  Difficulty Making or Keeping Friends  Family Structure  Food Situation In Household - Past 12 Months
+--------------------------------  ---------------------  ---------------  -----------------------------------------  ------------------------------------  ----------------  --------------------------------------------
+                               1                      6                                                           2                                     1                 1                                             8
+                               2                     36                                                           1                                     2                 6                                            12
+                               1                     48                                                           1                                     1                 4                                             3
+                               2                     12                                                           2                                     1                 4                                            15
+                               1                      6                                                           2                                     2                 8                                             9
+                               2                     48                                                           3                                     1                 2                                             6
+                               1                     36                                                           1                                     2                 3                                            11
+                               1                     12                                                           1                                     1                 5                                             4
+                               2                      6                                                           1                                     1                 3                                            17
+                               1                     48                                                           2                                     2                 2                                            10
+
